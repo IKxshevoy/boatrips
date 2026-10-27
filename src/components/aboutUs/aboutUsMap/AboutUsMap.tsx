@@ -17,7 +17,10 @@ export const AboutUsMap = () => {
           <span className={styles.findIcon}>
             <Icon name="pin" size={22} />
           </span>
-          <h2 className={styles.title} id="find-us-title">
+          <h2
+            className={`${styles.title} section-title section-title--light`}
+            id="find-us-title"
+          >
             {t("how_to_find_us")}
           </h2>
           <p className={styles.text}>

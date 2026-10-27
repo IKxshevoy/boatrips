@@ -2,6 +2,7 @@ import React from "react";
 import { useTranslations } from "next-intl";
 import Icon, { type IconName } from "@/components/tour/Icon";
 import VideoFacade from "@/components/tour/VideoFacade";
+import SeaDecor from "@/components/decor/SeaDecor";
 import styles from "./features.module.scss";
 
 const items: { key: string; icon: IconName }[] = [
@@ -16,10 +17,17 @@ const Features = () => {
   const t = useTranslations("features");
 
   return (
-    <section className={styles.features} aria-labelledby="features-title">
+    <section
+      className={`${styles.features} wave-both has-decor`}
+      aria-labelledby="features-title"
+    >
+      <SeaDecor preset="dark" />
       <div className={`container ${styles.grid}`}>
         <div className={styles.intro}>
-          <h2 className={styles.title} id="features-title">
+          <h2
+            className={`${styles.title} section-title section-title--light`}
+            id="features-title"
+          >
             {t("why")} <span className={styles.accent}>{t("you")}</span>{" "}
             {t("should_go_with")} <span className={styles.accent}>{t("us")}</span>?
           </h2>

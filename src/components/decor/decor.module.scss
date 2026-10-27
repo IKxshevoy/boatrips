@@ -1,0 +1,101 @@
+@use "mixins" as *;
+
+.decor {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.item {
+  position: absolute;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  animation: bob 11s ease-in-out infinite;
+  will-change: transform;
+
+  &:nth-child(2n) {
+    animation-duration: 14s;
+    animation-direction: alternate-reverse;
+  }
+
+  &:nth-child(3n) {
+    animation-duration: 17s;
+  }
+}
+
+.ocean {
+  color: rgb(22 109 175 / 22%);
+}
+
+.accent {
+  color: rgb(235 141 44 / 32%);
+}
+
+.light {
+  color: rgb(255 255 255 / 14%);
+}
+
+// secondary floaters need real page margins; phones get none at all
+.hideMobile {
+  @include down(xl) {
+    display: none;
+  }
+}
+
+.decor {
+  @include down(md) {
+    display: none;
+  }
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(-3deg);
+  }
+  50% {
+    transform: translate(10px, -14px) rotate(4deg);
+  }
+}
+
+/* preview-only style picker */
+.picker {
+  position: fixed;
+  left: 12px;
+  bottom: 96px;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 999px;
+  background: var(--c-navy);
+  color: var(--c-white);
+  box-shadow: var(--shadow-lg);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+
+  span {
+    padding: 0 8px;
+    opacity: 0.7;
+  }
+
+  button {
+    padding: 8px 12px;
+    border-radius: 999px;
+    text-transform: capitalize;
+
+    &[aria-pressed="true"] {
+      background: var(--c-accent);
+    }
+  }
+
+  @include up(lg) {
+    bottom: 20px;
+  }
+}

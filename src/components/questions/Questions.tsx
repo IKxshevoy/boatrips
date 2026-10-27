@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import ContactForm from "./contactForm/ContactForm";
 import Icon from "@/components/tour/Icon";
 import { JsonLd } from "@/lib/seo";
+import SeaDecor from "@/components/decor/SeaDecor";
 import styles from "./questions.module.scss";
 
 const keys = [
@@ -22,7 +23,11 @@ const Questions = () => {
   }));
 
   return (
-    <section className={styles.wrapper} aria-labelledby="faq-title">
+    <section
+      className={`${styles.wrapper} has-decor`}
+      aria-labelledby="faq-title"
+    >
+      <SeaDecor preset="b" />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -36,7 +41,7 @@ const Questions = () => {
       />
       <div className={`container ${styles.grid}`}>
         <div>
-          <h2 className={styles.title} id="faq-title">
+          <h2 className={`${styles.title} section-title`} id="faq-title">
             {t("popular")} <span className={styles.accent}>{t("questions")}</span>
           </h2>
           <div className={styles.list}>

@@ -4,7 +4,7 @@
   display: grid;
   gap: var(--section-y);
   padding-block: var(--section-y);
-  background: var(--c-foam);
+  --wave-bg: var(--c-foam);
 }
 
 .row {

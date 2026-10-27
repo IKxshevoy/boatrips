@@ -8,6 +8,7 @@ import { getMessages, getTranslations } from "next-intl/server";
 import { NextIntlClientProvider } from "next-intl";
 import Script from "next/script";
 import PageLoader from "@/components/loader/PageLoader";
+import HeadingStyle from "@/components/decor/HeadingStyle";
 import { JsonLd, alternates } from "@/lib/seo";
 import { EMAIL, PHONE, SITE_URL } from "@/data/tours";
 
@@ -105,6 +106,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <Navbar />
           <main id="main">{children}</main>
           <Footer />
+          <HeadingStyle />
         </NextIntlClientProvider>
       </body>
     </html>

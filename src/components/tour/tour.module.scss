@@ -87,6 +87,8 @@
 
 .headCenter {
   text-align: center;
+  --title-mx: auto;
+  --ghost-align: center;
 
   .lead {
     margin-inline: auto;
@@ -115,9 +117,8 @@
 }
 
 .sectionTint {
-  background:
-    radial-gradient(1200px 400px at 90% 0%, rgb(22 109 175 / 6%), transparent 60%),
-    var(--c-foam);
+  // colour + texture come from the global `ripple-bg` class
+  --wave-bg: var(--c-foam);
 }
 
 /* ---------- hero ---------- */
@@ -315,6 +316,10 @@
   width: 100%;
   height: clamp(28px, 5vw, 70px);
   fill: var(--c-white);
+
+  .heroFoam & {
+    fill: var(--c-foam);
+  }
 }
 
 /* ---------- overview (single tours) ---------- */

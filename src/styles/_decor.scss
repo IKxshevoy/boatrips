@@ -1,0 +1,182 @@
+// Global decorative layer: section titles (3 switchable styles) and wave
+// dividers between sections. Variant is picked by <html data-heading="…">.
+
+$wave: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath fill-opacity='.35' d='M0 80V38c140-30 300-36 460-14s300 40 460 26 330-48 520-24v54z'/%3E%3Cpath d='M0 80V52c180-26 360-30 540-8s340 30 500 14 270-30 400-18v40z'/%3E%3C/svg%3E";
+$brush: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 18'%3E%3Cpath d='M3 11c18-8 36-8 54 0s36 8 54 0 36-8 54 0 36 8 52 0' fill='none' stroke='%23eb8d2c' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E";
+
+/* ---------- wave dividers ---------- */
+.wave-top,
+.wave-bottom,
+.wave-both {
+  position: relative;
+  --wave-h: clamp(28px, 4.5vw, 72px);
+}
+
+.wave-top::before,
+.wave-both::before,
+.wave-bottom::after,
+.wave-both::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: var(--wave-h);
+  background: var(--wave-bg, var(--c-foam));
+  -webkit-mask: url("#{$wave}") center / 100% 100% no-repeat;
+  mask: url("#{$wave}") center / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.wave-top::before,
+.wave-both::before {
+  bottom: calc(100% - 1px);
+}
+
+.wave-bottom::after,
+.wave-both::after {
+  top: calc(100% - 1px);
+  transform: scale(-1, -1);
+}
+
+// faint water-ripple texture for tinted sections
+.ripple-bg {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgb(22 109 175 / 7%) 0 2px, transparent 3px),
+    repeating-radial-gradient(
+      circle at 88% 12%,
+      transparent 0 26px,
+      rgb(22 109 175 / 5%) 27px 28px
+    ),
+    repeating-radial-gradient(
+      circle at 6% 92%,
+      transparent 0 30px,
+      rgb(235 141 44 / 6%) 31px 32px
+    );
+  background-size:
+    28px 28px,
+    auto,
+    auto;
+  background-color: var(--c-foam);
+}
+
+/* ---------- section titles ---------- */
+.section-title {
+  position: relative;
+  isolation: isolate;
+}
+
+// shared: little wave mark before the eyebrow-less titles is skipped; the
+// variants below decide the look. Default (no attribute) = "wave".
+
+/* variant: wave — brush underline that draws in on scroll */
+html:not([data-heading]) .section-title,
+[data-heading="wave"] .section-title {
+  &::after {
+    content: "";
+    display: block;
+    width: clamp(120px, 14vw, 190px);
+    height: 16px;
+    margin-top: 0.35em;
+    margin-left: var(--title-mx, 0);
+    margin-right: var(--title-mx, 0);
+    background: url("#{$brush}") left center / 100% 100% no-repeat;
+    clip-path: inset(0 0 0 0);
+  }
+
+  @supports (animation-timeline: view()) {
+    &::after {
+      animation: brush-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 35%;
+    }
+  }
+}
+
+@keyframes brush-draw {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* variant: photo — headline filled with drifting sea-foam footage */
+[data-heading="photo"] .section-title:not(.section-title--light) {
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    background: url("/bg_title.webp") center / 140% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    background-size: 120% auto;
+    animation: foam-drift 24s ease-in-out infinite alternate;
+    filter: saturate(1.35);
+  }
+}
+
+[data-heading="photo"] .section-title--light {
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    background: url("/bg_title.webp") center / 140% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: foam-drift 24s ease-in-out infinite alternate;
+    filter: brightness(1.9) saturate(0.6);
+  }
+}
+
+@keyframes foam-drift {
+  from {
+    background-position: 0% 30%;
+  }
+  to {
+    background-position: 100% 70%;
+  }
+}
+
+/* variant: ghost — oversized outlined echo of the title behind it */
+[data-heading="ghost"] .section-title {
+  padding-top: 0.35em;
+
+  &::before {
+    content: attr(data-ghost);
+    position: absolute;
+    z-index: -1;
+    top: -0.2em;
+    // clipped to the heading box so it can never widen the page
+    left: 0;
+    right: 0;
+    overflow: hidden;
+    text-align: var(--ghost-align, left);
+    font-size: 2.1em;
+    line-height: 1;
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgb(22 109 175 / 16%);
+    pointer-events: none;
+    user-select: none;
+  }
+}
+
+[data-heading="ghost"] .section-title--light::before {
+  -webkit-text-stroke-color: rgb(255 255 255 / 14%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-title,
+  .section-title::after {
+    animation: none !important;
+  }
+}
+
+/* sections hosting <SeaDecor/>: keep real content above the floaters */
+.has-decor {
+  position: relative;
+
+  > .container,
+  > .container-wide {
+    position: relative;
+    z-index: 1;
+  }
+}

@@ -1,6 +1,8 @@
 /*-----------------------------------*\
   #TOKENS
 \*-----------------------------------*/
+@use "decor";
+
 :root {
   /* palette — Atlantic blues + Algarve sunset accent */
   --c-ink: #0b1f33;
@@ -9,7 +11,7 @@
   --c-ocean-600: #0f5a93;
   --c-ocean-700: #0b4a7a;
   --c-sky: #e8f2fa;
-  --c-foam: #f5f9fc;
+  --c-foam: #edf5fb;
   --c-sand: #fbf6ef;
   --c-accent: #eb8d2c;
   --c-accent-600: #d97a17;

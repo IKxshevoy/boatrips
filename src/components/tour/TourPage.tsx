@@ -21,6 +21,7 @@ import VideoFacade from "./VideoFacade";
 import TourGallery from "./TourGallery";
 import Reviews from "./Reviews";
 import ExpandableText from "./ExpandableText";
+import SeaDecor from "@/components/decor/SeaDecor";
 import s from "./tour.module.scss";
 
 // keys come from tour config at runtime, so use a loose translator type
@@ -44,7 +45,7 @@ const SectionHead = ({
 }) => (
   <header className={`${s.head} ${center ? s.headCenter : ""}`}>
     {eyebrow && <p className={s.eyebrow}>{eyebrow}</p>}
-    <h2 className={s.h2} id={id}>
+    <h2 className={`${s.h2} section-title`} id={id}>
       {title}
     </h2>
     {text && <p className={s.lead}>{text}</p>}
@@ -57,7 +58,10 @@ const Hero = ({ tour, t, ui }: { tour: TourConfig; t: T; ui: T }) => {
   const { hero } = tour;
   const bookHref = tour.options ? "#options" : tour.bookingUrl!;
   return (
-    <section className={s.hero} aria-labelledby="tour-title">
+    <section
+      className={`${s.hero} ${tour.options ? s.heroFoam : ""}`}
+      aria-labelledby="tour-title"
+    >
       <Image
         src={hero.image}
         alt={tour.name}
@@ -167,7 +171,12 @@ const TrustList = ({ ui }: { ui: T }) => (
 const Overview = ({ tour, t, ui }: { tour: TourConfig; t: T; ui: T }) => {
   const o = tour.overview!;
   return (
-    <section className={s.section} id="overview" aria-labelledby="overview-title">
+    <section
+      className={`${s.section} has-decor`}
+      id="overview"
+      aria-labelledby="overview-title"
+    >
+      <SeaDecor preset="a" />
       <div className={`container ${s.overview}`}>
         <div className={s.overviewText}>
           <SectionHead
@@ -314,10 +323,11 @@ const OptionCard = ({
 
 const Options = ({ tour, t, ui }: { tour: TourConfig; t: T; ui: T }) => (
   <section
-    className={`${s.section} ${s.sectionTint}`}
+    className={`${s.section} ${s.sectionTint} ripple-bg wave-bottom has-decor`}
     id="overview"
     aria-labelledby="options-title"
   >
+    <SeaDecor preset="a" />
     <div className="container">
       <SectionHead
         id="options-title"
@@ -374,7 +384,8 @@ const Highlights = ({ tour, t, ui }: { tour: TourConfig; t: T; ui: T }) => (
 );
 
 const VideoSection = ({ tour, t, ui }: { tour: TourConfig; t: T; ui: T }) => (
-  <section className={s.section} aria-labelledby="video-title">
+  <section className={`${s.section} has-decor`} aria-labelledby="video-title">
+    <SeaDecor preset="b" />
     <div className={`container ${tour.options ? s.videoSplit : ""}`}>
       <div>
         <SectionHead id="video-title" title={ui("video")} center={!tour.options} />
@@ -392,7 +403,11 @@ const VideoSection = ({ tour, t, ui }: { tour: TourConfig; t: T; ui: T }) => (
 /* ------------------------------------------------------------------ */
 
 const GallerySection = ({ tour, ui }: { tour: TourConfig; ui: T }) => (
-  <section className={`${s.section} ${s.sectionTint}`} aria-labelledby="gallery-title">
+  <section
+    className={`${s.section} ${s.sectionTint} ripple-bg wave-both has-decor`}
+    aria-labelledby="gallery-title"
+  >
+    <SeaDecor preset="c" />
     <div className="container">
       <SectionHead id="gallery-title" title={ui("gallery")} />
       <TourGallery images={tour.gallery} alt={tour.name} />
@@ -407,7 +422,8 @@ const INFO_BLOCKS: { key: keyof TourConfig["info"]; title: string; icon: IconNam
 ];
 
 const InfoSection = ({ tour, t, ui }: { tour: TourConfig; t: T; ui: T }) => (
-  <section className={s.section} aria-labelledby="info-title">
+  <section className={`${s.section} has-decor`} aria-labelledby="info-title">
+    <SeaDecor preset="b" />
     <div className="container">
       <SectionHead id="info-title" title={ui("good_to_know")} />
       <div className={s.infoGrid}>
@@ -434,7 +450,11 @@ const InfoSection = ({ tour, t, ui }: { tour: TourConfig; t: T; ui: T }) => (
 
 const ReviewsSection = ({ tour, ui }: { tour: TourConfig; ui: T }) =>
   tour.reviews ? (
-    <section className={`${s.section} ${s.sectionTint}`} aria-labelledby="reviews-title">
+    <section
+      className={`${s.section} ${s.sectionTint} ripple-bg wave-both has-decor`}
+      aria-labelledby="reviews-title"
+    >
+      <SeaDecor preset="a" />
       <div className="container">
         <SectionHead id="reviews-title" title={ui("reviews")} />
         <Reviews type={tour.reviews} />
@@ -443,7 +463,12 @@ const ReviewsSection = ({ tour, ui }: { tour: TourConfig; ui: T }) =>
   ) : null;
 
 const MeetingSection = ({ tour, ui, mt }: { tour: TourConfig; ui: T; mt: T }) => (
-  <section className={s.section} aria-labelledby="meeting-title">
+  <section
+    className={`${s.section} ${
+      tour.reviews ? "" : `${s.sectionTint} ripple-bg wave-top`
+    }`}
+    aria-labelledby="meeting-title"
+  >
     <div className={`container ${s.meeting}`}>
       <div className={s.meetingCard}>
         <span className={s.infoIcon}>
@@ -489,7 +514,7 @@ const PrivateCta = ({ tour, t, ui }: { tour: TourConfig; t: T; ui: T }) => (
     />
     <div className={`container ${s.privateInner}`}>
       <div>
-        <h2 className={s.h2} id="private-title">
+        <h2 className={`${s.h2} section-title section-title--light`} id="private-title">
           {t("private_tour")}
         </h2>
         <p className={s.lead}>{ui("private_text")}</p>

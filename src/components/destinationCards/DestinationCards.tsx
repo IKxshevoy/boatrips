@@ -5,6 +5,7 @@ import { tourCards, cardMeta } from "@/data/tourCards";
 import { Link } from "@/i18n";
 import { toParagraphs } from "@/lib/text";
 import Icon from "@/components/tour/Icon";
+import SeaDecor from "@/components/decor/SeaDecor";
 import styles from "./destinationCards.module.scss";
 
 const DestinationCards = () => {
@@ -14,12 +15,16 @@ const DestinationCards = () => {
   const quote = toParagraphs(t.raw("blockquote"));
 
   return (
-    <section className={styles.section} aria-labelledby="experiences-title">
+    <section
+      className={`${styles.section} has-decor`}
+      aria-labelledby="experiences-title"
+    >
+      <SeaDecor preset="c" />
       <div className="container">
         <div className={styles.head}>
           <div>
             <p className={styles.eyebrow}>Boatrips · Lagos</p>
-            <h2 className={styles.title} id="experiences-title">
+            <h2 className={`${styles.title} section-title`} id="experiences-title">
               {t("title")}
             </h2>
             <p className={styles.text}>{t("description")}</p>

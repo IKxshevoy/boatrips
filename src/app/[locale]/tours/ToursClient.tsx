@@ -35,7 +35,10 @@ const ToursClient = () => {
         </div>
       </section>
 
-      <section className={styles.listing} aria-label={ui("all_tours")}>
+      <section
+        className={`${styles.listing} ripple-bg`}
+        aria-label={ui("all_tours")}
+      >
         <div className="container">
           <p className={styles.intro}>{exp("description")}</p>
           <ul className={styles.grid}>
