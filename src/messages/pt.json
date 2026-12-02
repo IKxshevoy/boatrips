@@ -500,6 +500,7 @@
   },
 
   "navbar": {
+    "custom_tour": "Passeio à medida",
     "home": "Início",
     "tours": "Passeios",
     "ponta_da_piedade": "Ponta da Piedade",
@@ -646,5 +647,257 @@
     "contact": "Contacte-nos",
     "our_tours": "Os nossos passeios",
     "tours_intro": "Das grutas marinhas à vela ao pôr do sol — todos os passeios partem da marina de Lagos."
+  },
+  "custom_tour": {
+    "nav": "Passeio à medida",
+    "crumb": "Passeio à medida",
+    "meta": {
+      "title": "Passeios de barco à medida em Lagos, Algarve | Crie o seu passeio | Boatrips",
+      "description": "Crie o seu próprio passeio de barco privado em Lagos: escolha o barco, o percurso, a hora e os extras — de uma velejada ao nascer do sol a uma expedição de um dia até Sagres. Qualquer desejo, tornamos realidade."
+    },
+    "hero": {
+      "kicker": "À medida · Privado · Inesquecível",
+      "title_lead": "O seu mar.",
+      "title_accent": "As suas regras.",
+      "lead": "Desenhe um passeio que só existe para si — qualquer barco da nossa frota, qualquer percurso pelo Algarve, qualquer ideia, por mais ousada que seja. Conte-nos o sonho; nós traçamos o rumo.",
+      "cta": "Começar a criar",
+      "cta_chat": "Fale connosco",
+      "stat_vessels": "barcos à escolha",
+      "stat_guests": "pessoas máx. a bordo",
+      "stat_routes": "percursos possíveis"
+    },
+    "manifesto": {
+      "eyebrow": "Nenhuma ideia é demasiado ambiciosa",
+      "ghost": "Além",
+      "title": "Se o consegue sonhar, nós navegamos",
+      "text": "Uma hora tranquila nas grutas ou uma verdadeira expedição, um pedido de casamento ao pôr do sol ou uma festa para trinta — mais de 25 anos no mar ensinaram-nos uma coisa: tudo é possível com a tripulação certa.",
+      "limit": "O único limite é o número de lugares em cada barco — tudo o resto é consigo."
+    },
+    "ideas": {
+      "sagres": {
+        "tag": "Expedição",
+        "title": "Até ao fim do mundo",
+        "text": "Um dia inteiro pela costa selvagem até Sagres e ao Cabo de São Vicente — onde a Europa termina."
+      },
+      "proposal": {
+        "tag": "Romance",
+        "title": "A pergunta ao pôr do sol",
+        "text": "Flores, champanhe, uma enseada escondida e uma tripulação que sabe guardar segredos."
+      },
+      "party": {
+        "tag": "Celebração",
+        "title": "Uma festa nas ondas",
+        "text": "Aniversário, despedida de solteiro ou dia de equipa num catamarã — música, comida e mergulhos."
+      },
+      "dawn": {
+        "tag": "Hora mágica",
+        "title": "Velejar rumo à aurora",
+        "text": "Sair da marina ainda de noite e saudar a primeira luz na Ponta da Piedade."
+      }
+    },
+    "builder": {
+      "eyebrow": "Construtor de passeios",
+      "ghost": "Criar",
+      "title": "Construa a sua viagem",
+      "text": "Escolha o que gosta — cada passo é opcional. Não tem a certeza? Salte-o, descreva o seu sonho por palavras suas e nós tratamos do resto."
+    },
+    "capacity": "até {max} pessoas",
+    "badge_epic": "épico",
+    "other": "Outro…",
+    "other_label": "Outro",
+    "other_placeholder": "Diga-nos o que tem em mente",
+    "other_where": "O seu sítio ou percurso",
+    "other_where_placeholder": "Para onde gostaria de ir?",
+    "steps": {
+      "vessel": {
+        "title": "Tripulação & barco",
+        "hint": "Quantos são, e que barco o chama?",
+        "guests": "Pessoas",
+        "full": "São todos os lugares deste barco ({max}). Precisa de mais? Escolha um maior.",
+        "too_small": "Máx. {max} pessoas — pequeno demais para o grupo",
+        "not_sure": "Na dúvida? Deixe vazio e sugerimos o barco ideal."
+      },
+      "when": {
+        "title": "Quando & quanto tempo",
+        "hint": "Uma data, uma duração e a luz com que gostaria de navegar.",
+        "duration": "Duração",
+        "time": "Altura do dia"
+      },
+      "where": {
+        "title": "Para onde",
+        "hint": "Escolha quantos quiser — nós desenhamos o percurso."
+      },
+      "onboard": {
+        "title": "A bordo",
+        "hint": "Atividades e extras para o tornar seu."
+      },
+      "occasion": {
+        "title": "A ocasião",
+        "hint": "Ajuda-nos a criar o ambiente certo."
+      },
+      "wish": {
+        "title": "O seu desejo mais ousado",
+        "hint": "Não encontrou acima? É aqui que entra.",
+        "placeholder": "Um violinista no convés ao pôr do sol? Pequeno-almoço numa gruta? Seguir os golfinhos o dia todo? Conte-nos tudo — quanto mais ousado, melhor.",
+        "promise": "Estamos abertos a qualquer desejo, por mais ambicioso que seja — e faremos tudo para o tornar realidade."
+      },
+      "contact": {
+        "title": "Para onde enviamos o seu plano?",
+        "hint": "Respondemos com uma proposta e um preço à medida."
+      }
+    },
+    "vessels": {
+      "traditional": {
+        "name": "Barco tradicional",
+        "desc": "Barco português clássico, pequeno o suficiente para entrar nas grutas mais estreitas.",
+        "tags": {
+          "grottoes": "Dentro das grutas",
+          "authentic": "Autêntico"
+        }
+      },
+      "speedboat": {
+        "name": "Lancha rápida",
+        "desc": "Rápida e ágil — chega a Benagil e às grutas distantes num instante.",
+        "tags": {
+          "fast": "Rápida",
+          "far": "Longo alcance"
+        }
+      },
+      "yacht": {
+        "name": "Veleiro",
+        "desc": "Elegante, íntimo e silencioso à vela — puro luxo no mar.",
+        "tags": {
+          "luxury": "Luxo",
+          "sailing": "À vela"
+        }
+      },
+      "cruiser": {
+        "name": "Barco costeiro",
+        "desc": "Espaçoso e estável, com sombra — ótimo para famílias e grupos grandes.",
+        "tags": {
+          "groups": "Grupos",
+          "shade": "Sombra"
+        }
+      },
+      "catamaran": {
+        "name": "Catamarã à vela",
+        "desc": "Convés enorme, redes para relaxar e brinquedos aquáticos — feito para celebrar.",
+        "tags": {
+          "space": "Mais espaço",
+          "toys": "Brinquedos aquáticos"
+        }
+      }
+    },
+    "durations": {
+      "1h": "1 hora",
+      "2h": "2 horas",
+      "half": "Meio dia",
+      "full": "Dia inteiro",
+      "expedition": "Expedição"
+    },
+    "times": {
+      "sunrise": "Nascer do sol",
+      "morning": "Manhã",
+      "afternoon": "Tarde",
+      "sunset": "Pôr do sol",
+      "night": "Sob as estrelas"
+    },
+    "destinations": {
+      "piedade": {
+        "name": "Ponta da Piedade",
+        "desc": "Falésias douradas, arcos e grutas"
+      },
+      "benagil": {
+        "name": "Gruta de Benagil",
+        "desc": "A famosa gruta em forma de catedral"
+      },
+      "bay": {
+        "name": "Baía de Lagos & praias",
+        "desc": "Meia Praia, Porto de Mós, enseadas escondidas"
+      },
+      "alvor": {
+        "name": "Alvor & a ria",
+        "desc": "Águas calmas e grandes areais"
+      },
+      "sagres": {
+        "name": "Sagres & Cabo de São Vicente",
+        "desc": "A ponta selvagem do sudoeste da Europa"
+      },
+      "dolphins": {
+        "name": "Mar aberto & golfinhos",
+        "desc": "Ao largo, em busca da vida marinha"
+      },
+      "surprise": {
+        "name": "Surpreenda-me",
+        "desc": "O capitão escolhe os melhores sítios"
+      }
+    },
+    "extras": {
+      "snorkel": "Snorkeling",
+      "paddle": "Paddle",
+      "swim": "Paragens para nadar",
+      "fishing": "Pesca",
+      "drinks": "Bebidas & champanhe",
+      "food": "Comida & petiscos",
+      "photo": "Fotógrafo / drone",
+      "decor": "Decoração",
+      "music": "Música",
+      "guide": "Guia na sua língua"
+    },
+    "occasions": {
+      "family": "Em família",
+      "romance": "Romântico",
+      "proposal": "Pedido de casamento",
+      "birthday": "Aniversário",
+      "friends": "Amigos",
+      "corporate": "Empresa",
+      "shoot": "Sessão de foto / filme"
+    },
+    "summary": {
+      "title": "A sua viagem",
+      "choose_vessel": "Escolha o seu barco",
+      "request_title": "Pedido de passeio à medida",
+      "seats": "Lugares ocupados",
+      "vessel": "Barco",
+      "any": "Sugiram o melhor",
+      "guests": "Pessoas",
+      "date": "Data",
+      "duration": "Quando",
+      "time": "Altura do dia",
+      "where": "Percurso",
+      "onboard": "A bordo",
+      "occasion": "Ocasião",
+      "wish": "Desejo especial",
+      "price": "Preço",
+      "on_request": "À medida do seu plano"
+    },
+    "form": {
+      "name": "O seu nome",
+      "email": "Email",
+      "phone": "Telefone / WhatsApp",
+      "date": "Data preferida",
+      "name_error": "Indique o seu nome",
+      "email_error": "Introduza um email válido",
+      "send": "Enviar a minha viagem",
+      "sending": "A enviar…",
+      "error": "Algo correu mal. Tente de novo dentro de momentos.",
+      "sent_title": "A sua viagem está a caminho!",
+      "sent_text": "Obrigado! A nossa tripulação já está a traçar o rumo — entraremos em contacto muito em breve com uma proposta à medida."
+    },
+    "how": {
+      "title": "Como funciona",
+      "one": {
+        "title": "Partilhe a sua ideia",
+        "text": "Use o construtor ou simplesmente descreva o seu sonho — quanto mais detalhes, melhor."
+      },
+      "two": {
+        "title": "Criamos o plano",
+        "text": "A nossa tripulação verifica o barco, o percurso e o tempo e envia-lhe uma proposta e um preço à medida."
+      },
+      "three": {
+        "title": "Zarpar",
+        "text": "Confirme, embarque na marina de Lagos e aproveite um dia feito só para si."
+      }
+    }
   }
 }

@@ -487,6 +487,7 @@
     "cant_find": "Falls Sie den Ort nicht finden, kontaktieren Sie uns bitte unter +351969184712"
   },
   "navbar": {
+    "custom_tour": "Individuelle Tour",
     "home": "Startseite",
     "tours": "Touren",
     "contact_us": "Kontakt",
@@ -631,5 +632,257 @@
     "contact": "Kontakt",
     "our_tours": "Unsere Touren",
     "tours_intro": "Von Meereshöhlen bis zum Segeln bei Sonnenuntergang — alle Touren starten im Hafen von Lagos."
+  },
+  "custom_tour": {
+    "nav": "Individuelle Tour",
+    "crumb": "Individuelle Tour",
+    "meta": {
+      "title": "Individuelle Bootstouren in Lagos, Algarve | Deine Wunschtour | Boatrips",
+      "description": "Gestalte deine eigene private Bootstour in Lagos: Boot, Route, Uhrzeit und Extras wählen — vom Segeltörn bei Sonnenaufgang bis zur Tagesexpedition nach Sagres. Jeder Wunsch wird wahr."
+    },
+    "hero": {
+      "kicker": "Maßgeschneidert · Privat · Unvergesslich",
+      "title_lead": "Dein Meer.",
+      "title_accent": "Deine Regeln.",
+      "lead": "Gestalte eine Tour, die es nur für dich gibt — jedes Boot unserer Flotte, jede Route entlang der Algarve, jede noch so kühne Idee. Erzähl uns deinen Traum, wir setzen den Kurs.",
+      "cta": "Tour gestalten",
+      "cta_chat": "Schreib uns",
+      "stat_vessels": "Boote zur Auswahl",
+      "stat_guests": "Gäste max. an Bord",
+      "stat_routes": "mögliche Routen"
+    },
+    "manifesto": {
+      "eyebrow": "Keine Idee ist zu groß",
+      "ghost": "Grenzenlos",
+      "title": "Was du träumst, segeln wir",
+      "text": "Eine ruhige Stunde in den Grotten oder eine echte Expedition, ein Heiratsantrag bei Sonnenuntergang oder eine Party für dreißig — über 25 Jahre auf See haben uns gelehrt: Jeder Wunsch ist möglich, wenn die richtige Crew dahintersteht.",
+      "limit": "Die einzige Grenze ist die Anzahl der Plätze auf jedem Boot — alles andere bestimmst du."
+    },
+    "ideas": {
+      "sagres": {
+        "tag": "Expedition",
+        "title": "Bis ans Ende der Welt",
+        "text": "Ein ganzer Tag entlang der wilden Küste bis Sagres und zum Kap São Vicente — dort, wo Europa endet."
+      },
+      "proposal": {
+        "tag": "Romantik",
+        "title": "Die Frage bei Sonnenuntergang",
+        "text": "Blumen, Champagner, eine versteckte Bucht und eine Crew, die Geheimnisse bewahren kann."
+      },
+      "party": {
+        "tag": "Feier",
+        "title": "Party auf den Wellen",
+        "text": "Geburtstag, Junggesellenabschied oder Teamtag auf dem Katamaran — Musik, Essen und Badestopps."
+      },
+      "dawn": {
+        "tag": "Magische Stunde",
+        "title": "Segeln in den Morgen",
+        "text": "Im Dunkeln aus der Marina auslaufen und das erste Licht an der Ponta da Piedade begrüßen."
+      }
+    },
+    "builder": {
+      "eyebrow": "Tour-Baukasten",
+      "ghost": "Gestalten",
+      "title": "Stell deine Reise zusammen",
+      "text": "Wähle, was dir gefällt — jeder Schritt ist optional. Unsicher? Überspring ihn, beschreib deinen Traum in eigenen Worten, um den Rest kümmern wir uns."
+    },
+    "capacity": "bis {max} Gäste",
+    "badge_epic": "episch",
+    "other": "Anderes…",
+    "other_label": "Anderes",
+    "other_placeholder": "Erzähl uns, was du dir vorstellst",
+    "other_where": "Dein eigener Ort oder deine Route",
+    "other_where_placeholder": "Wohin möchtest du?",
+    "steps": {
+      "vessel": {
+        "title": "Crew & Boot",
+        "hint": "Wie viele seid ihr, und welches Boot ruft dich?",
+        "guests": "Gäste",
+        "full": "Das sind alle Plätze auf diesem Boot ({max}). Mehr? Wähl ein größeres.",
+        "too_small": "Max. {max} Gäste — zu klein für eure Gruppe",
+        "not_sure": "Unsicher beim Boot? Lass es leer, wir schlagen das passende vor."
+      },
+      "when": {
+        "title": "Wann & wie lange",
+        "hint": "Ein Datum, eine Dauer und das Licht, in dem du segeln möchtest.",
+        "duration": "Dauer",
+        "time": "Tageszeit"
+      },
+      "where": {
+        "title": "Wohin",
+        "hint": "Wähle so viele Ziele du möchtest — wir zeichnen die Route."
+      },
+      "onboard": {
+        "title": "An Bord",
+        "hint": "Aktivitäten und Extras, die die Tour zu deiner machen."
+      },
+      "occasion": {
+        "title": "Der Anlass",
+        "hint": "Damit wir die richtige Stimmung schaffen."
+      },
+      "wish": {
+        "title": "Dein kühnster Wunsch",
+        "hint": "Oben nicht dabei? Dann gehört er hierher.",
+        "placeholder": "Ein Geiger an Deck bei Sonnenuntergang? Frühstück in einer Meereshöhle? Den ganzen Tag Delfinen folgen? Erzähl uns alles — je mutiger, desto besser.",
+        "promise": "Wir sind offen für jeden Wunsch, egal wie ambitioniert — und tun alles, um ihn wahr werden zu lassen."
+      },
+      "contact": {
+        "title": "Wohin schicken wir deinen Plan?",
+        "hint": "Du bekommst ein maßgeschneidertes Angebot mit Preis."
+      }
+    },
+    "vessels": {
+      "traditional": {
+        "name": "Traditionelles Boot",
+        "desc": "Klassisches portugiesisches Boot, klein genug für die engsten Grotten.",
+        "tags": {
+          "grottoes": "In die Grotten",
+          "authentic": "Authentisch"
+        }
+      },
+      "speedboat": {
+        "name": "Speedboot",
+        "desc": "Schnell und wendig — im Nu bei Benagil und entfernten Höhlen.",
+        "tags": {
+          "fast": "Schnell",
+          "far": "Große Reichweite"
+        }
+      },
+      "yacht": {
+        "name": "Segelyacht",
+        "desc": "Elegant, privat und leise unter Segeln — purer Luxus auf dem Wasser.",
+        "tags": {
+          "luxury": "Luxus",
+          "sailing": "Unter Segeln"
+        }
+      },
+      "cruiser": {
+        "name": "Küstenboot",
+        "desc": "Geräumig und stabil, mit Schatten — ideal für große Familien und Gruppen.",
+        "tags": {
+          "groups": "Gruppen",
+          "shade": "Schatten"
+        }
+      },
+      "catamaran": {
+        "name": "Segelkatamaran",
+        "desc": "Riesiges Deck, Netze zum Entspannen und Wasserspielzeug — gemacht zum Feiern.",
+        "tags": {
+          "space": "Viel Platz",
+          "toys": "Wasserspielzeug"
+        }
+      }
+    },
+    "durations": {
+      "1h": "1 Stunde",
+      "2h": "2 Stunden",
+      "half": "Halber Tag",
+      "full": "Ganzer Tag",
+      "expedition": "Expedition"
+    },
+    "times": {
+      "sunrise": "Sonnenaufgang",
+      "morning": "Vormittag",
+      "afternoon": "Nachmittag",
+      "sunset": "Sonnenuntergang",
+      "night": "Unter Sternen"
+    },
+    "destinations": {
+      "piedade": {
+        "name": "Ponta da Piedade",
+        "desc": "Goldene Klippen, Bögen und Grotten"
+      },
+      "benagil": {
+        "name": "Benagil-Höhle",
+        "desc": "Die berühmte Höhle wie eine Kathedrale"
+      },
+      "bay": {
+        "name": "Bucht von Lagos & Strände",
+        "desc": "Meia Praia, Porto de Mós, versteckte Buchten"
+      },
+      "alvor": {
+        "name": "Alvor & Lagune",
+        "desc": "Ruhiges Wasser und weite Sandstrände"
+      },
+      "sagres": {
+        "name": "Sagres & Kap São Vicente",
+        "desc": "Die wilde Südwestspitze Europas"
+      },
+      "dolphins": {
+        "name": "Offenes Meer & Delfine",
+        "desc": "Hinaus aufs Meer auf der Suche nach Tieren"
+      },
+      "surprise": {
+        "name": "Überrasch mich",
+        "desc": "Der Kapitän wählt die schönsten Orte"
+      }
+    },
+    "extras": {
+      "snorkel": "Schnorcheln",
+      "paddle": "Stand-up-Paddle",
+      "swim": "Badestopps",
+      "fishing": "Angeln",
+      "drinks": "Getränke & Champagner",
+      "food": "Essen & Tapas",
+      "photo": "Fotograf / Drohne",
+      "decor": "Dekoration",
+      "music": "Musik",
+      "guide": "Guide in deiner Sprache"
+    },
+    "occasions": {
+      "family": "Familientag",
+      "romance": "Romantisch",
+      "proposal": "Heiratsantrag",
+      "birthday": "Geburtstag",
+      "friends": "Freunde",
+      "corporate": "Firmenevent",
+      "shoot": "Foto- / Filmshooting"
+    },
+    "summary": {
+      "title": "Deine Reise",
+      "choose_vessel": "Wähle dein Boot",
+      "request_title": "Anfrage individuelle Tour",
+      "seats": "Belegte Plätze",
+      "vessel": "Boot",
+      "any": "Bitte passendes vorschlagen",
+      "guests": "Gäste",
+      "date": "Datum",
+      "duration": "Wann",
+      "time": "Tageszeit",
+      "where": "Route",
+      "onboard": "An Bord",
+      "occasion": "Anlass",
+      "wish": "Besonderer Wunsch",
+      "price": "Preis",
+      "on_request": "Passend zu deinem Plan"
+    },
+    "form": {
+      "name": "Dein Name",
+      "email": "E-Mail",
+      "phone": "Telefon / WhatsApp",
+      "date": "Wunschdatum",
+      "name_error": "Bitte gib deinen Namen an",
+      "email_error": "Bitte gib eine gültige E-Mail ein",
+      "send": "Reise absenden",
+      "sending": "Wird gesendet…",
+      "error": "Etwas ist schiefgelaufen. Bitte versuch es gleich noch einmal.",
+      "sent_title": "Deine Reise ist unterwegs!",
+      "sent_text": "Danke! Unsere Crew plant schon den Kurs — du hörst sehr bald mit einem individuellen Angebot von uns."
+    },
+    "how": {
+      "title": "So funktioniert's",
+      "one": {
+        "title": "Teile deine Idee",
+        "text": "Nutze den Baukasten oder beschreibe einfach deinen Traum — je mehr Details, desto besser."
+      },
+      "two": {
+        "title": "Wir planen",
+        "text": "Unsere Crew prüft Boot, Route und Wetter und schickt dir ein maßgeschneidertes Angebot mit Preis."
+      },
+      "three": {
+        "title": "Leinen los",
+        "text": "Bestätigen, in der Marina von Lagos an Bord gehen und einen Tag genießen, der nur für dich gemacht ist."
+      }
+    }
   }
 }

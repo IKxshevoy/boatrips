@@ -153,6 +153,9 @@ export async function generateMetadata({
     "Lagos Portugal boat trips",
     "boat trips Lagos Portugal",
     "sea tours Lagos",
+    "custom boat tour Lagos",
+    "tailor-made boat trip Algarve",
+    "private boat charter Lagos",
   ];
 
   return {

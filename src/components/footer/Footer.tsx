@@ -78,6 +78,9 @@ const Footer: React.FC = () => {
               <Link href="/tours">{nav("tours")}</Link>
             </li>
             <li>
+              <Link href="/custom-tour">{nav("custom_tour")}</Link>
+            </li>
+            <li>
               <Link href="/contact">{t("help")}</Link>
             </li>
             <li>

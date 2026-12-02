@@ -154,6 +154,16 @@ const Navbar: React.FC = () => {
             </li>
             <li>
               <Link
+                href="/custom-tour"
+                className={`${styles.link} ${styles.special}`}
+                aria-current={isActive("/custom-tour") ? "page" : undefined}
+                onClick={closeMenu}
+              >
+                <span aria-hidden="true">✦</span> {t("custom_tour")}
+              </Link>
+            </li>
+            <li>
+              <Link
                 href="/contact"
                 className={styles.link}
                 aria-current={isActive("/contact") ? "page" : undefined}

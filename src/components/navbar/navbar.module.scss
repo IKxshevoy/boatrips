@@ -120,6 +120,30 @@
   }
 }
 
+/* "Custom tour" — highlighted with a twinkling star */
+.special {
+  gap: 6px;
+
+  span {
+    display: inline-block;
+    color: var(--c-accent);
+    animation: twinkle-star 2.4s ease-in-out infinite;
+  }
+}
+
+@keyframes twinkle-star {
+  50% {
+    opacity: 0.35;
+    transform: rotate(45deg) scale(0.8);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .special span {
+    animation: none;
+  }
+}
+
 .toggle {
   display: grid;
   place-items: center;
