@@ -1,6 +1,7 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
-import Image from "next/image";
+import Image, { type StaticImageData } from "next/image";
+import type { Locale } from "@/lib/locales";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n";
 import styles from "./navbar.module.scss";
@@ -11,7 +12,7 @@ import fr from "../../../public/flag/fr.webp";
 import pt from "../../../public/flag/pt.webp";
 import de from "../../../public/flag/de.webp";
 
-const languageOptions = [
+const languageOptions: { value: Locale; label: string; flag: StaticImageData }[] = [
   { value: "en", label: "EN", flag: en },
   { value: "fr", label: "FR", flag: fr },
   { value: "pt", label: "PT", flag: pt },

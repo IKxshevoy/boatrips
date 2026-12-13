@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import TourPage from "@/components/tour/TourPage";
 import { tours } from "@/data/tours";
 import { pageMetadata } from "@/lib/seo";
+import { getTranslations } from "next-intl/server";
 
 const SLUG = "yacht-cruise" as const;
 
+// title/description are localized in messages → "seo.yacht"
 const meta = {
-  title: "Yacht Cruise Lagos | Private Sailing Tours Algarve | Boatrips",
-  description:
-    "Luxury yacht cruises in Lagos, Portugal. Sunset, sunrise, golden hour & full-day private yacht tours along the stunning Algarve coastline.",
   keywords: [
     "yacht cruise Lagos",
     "yacht tour Lagos",
@@ -30,39 +29,24 @@ const meta = {
     "yacht cruise Portugal",
     "full day yacht tour Algarve",
   ],
-  openGraph: {
-    title: "Yacht Cruise in Lagos, Algarve | Boatrips",
-    description:
-      "Experience a luxury yacht cruise in Lagos, Portugal. Private sunset, sunrise & full-day yacht tours along the breathtaking Algarve coast.",
-    url: "https://www.boatrips.eu/yacht-cruise",
-    siteName: "Boatrips",
-    type: "website",
-    images: [
-      {
-        url: "https://www.boatrips.eu/Logo.webp",
-        width: 600,
-        height: 600,
-        alt: "Yacht Cruise Lagos Algarve",
-      },
-    ],
-  },
 } as const;
 
-export function generateMetadata({
+export async function generateMetadata({
   params: { locale },
 }: {
   params: { locale: string };
-}): Metadata {
+}): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "seo.yacht" });
   return pageMetadata({
     locale,
     path: `/${SLUG}`,
-    title: meta.title,
-    description: meta.description,
+    title: t("title"),
+    description: t("description"),
     keywords: [...meta.keywords],
-    ogTitle: meta.openGraph.title,
-    ogDescription: meta.openGraph.description,
+    ogTitle: t("og_title"),
+    ogDescription: t("og_description"),
     image: tours[SLUG].hero.image,
-    imageAlt: meta.openGraph.images[0].alt,
+    imageAlt: t("og_title"),
   });
 }
 

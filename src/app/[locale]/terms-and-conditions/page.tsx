@@ -98,6 +98,6 @@ export async function generateMetadata({
     locale,
     path: "/terms-and-conditions",
     title: `${t("title")} | Boatrips`,
-    description: t("privacyOverviewText"),
+    description: t("metaDescription"),
   });
 }

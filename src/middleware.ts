@@ -6,6 +6,11 @@ const nextIntlMiddleware = createMiddleware({
   locales,
   defaultLocale: "en" satisfies Locale,
   localePrefix: "always",
+  // hreflang is already emitted in <head> with absolute www URLs (see
+  // lib/seo). The middleware's Link header is built from the upstream host
+  // behind nginx (http://127.0.0.1:…), which sent Google conflicting,
+  // internal hreflang targets.
+  alternateLinks: false,
 });
 
 export default function (req: NextRequest): NextResponse {

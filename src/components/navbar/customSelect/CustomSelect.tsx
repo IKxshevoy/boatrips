@@ -1,12 +1,13 @@
 "use client";
 import styles from "./custom.module.scss";
 import React, { useState, useEffect, useRef } from "react";
-import { usePathname, useRouter } from "@/i18n";
+import { Link, usePathname, useRouter } from "@/i18n";
 import { useLocale, useTranslations } from "next-intl";
 import type { StaticImageData } from "next/image";
+import type { Locale } from "@/lib/locales";
 
 interface Choice {
-  value: string;
+  value: Locale;
   label: string;
   flag: StaticImageData;
 }
@@ -39,11 +40,19 @@ const CustomSelect: React.FC<CustomSelectProps> = ({ choice }) => {
     };
   }, [isMenuOpen]);
 
-  const handleLanguageClick = (value: string) => {
+  // Options are real <a hreflang> links so crawlers can discover every
+  // language version; the handler only adds hash preservation on top.
+  const handleLanguageClick = (e: React.MouseEvent, value: string) => {
     setIsMenuOpen(false);
-    if (value !== locale) {
+    if (value === locale) {
+      e.preventDefault();
+      return;
+    }
+    const hash = window.location.hash;
+    if (hash) {
       // keep the hash (e.g. #private-sunset) when switching language
-      router.replace(`${pathname}${window.location.hash}`, { locale: value });
+      e.preventDefault();
+      router.replace(`${pathname}${hash}`, { locale: value });
     }
   };
 
@@ -53,7 +62,6 @@ const CustomSelect: React.FC<CustomSelectProps> = ({ choice }) => {
         type="button"
         className={`${styles.selectedLanguage} ${isMenuOpen ? styles.active : ""}`}
         onClick={() => setIsMenuOpen((v) => !v)}
-        aria-haspopup="listbox"
         aria-expanded={isMenuOpen}
         aria-label={`${t("language")}: ${current.label}`}
       >
@@ -63,23 +71,27 @@ const CustomSelect: React.FC<CustomSelectProps> = ({ choice }) => {
           <path d="M6 9l6 6 6-6" />
         </svg>
       </button>
-      {isMenuOpen && (
-        <ul className={styles.languageMenu} role="listbox" aria-label={t("language")}>
-          {choice.map((lang) => (
-            <li key={lang.value}>
-              <button
-                type="button"
-                role="option"
-                aria-selected={lang.value === locale}
-                onClick={() => handleLanguageClick(lang.value)}
-              >
-                <img src={lang.flag.src} alt="" width={20} height={14} />
-                <span>{lang.label}</span>
-              </button>
-            </li>
-          ))}
-        </ul>
-      )}
+      {/* always in the DOM (hidden via CSS) so the links are crawlable */}
+      <ul
+        className={`${styles.languageMenu} ${isMenuOpen ? styles.open : ""}`}
+        aria-label={t("language")}
+      >
+        {choice.map((lang) => (
+          <li key={lang.value}>
+            <Link
+              href={pathname}
+              locale={lang.value}
+              hrefLang={lang.value}
+              lang={lang.value}
+              aria-current={lang.value === locale ? "true" : undefined}
+              onClick={(e) => handleLanguageClick(e, lang.value)}
+            >
+              <img src={lang.flag.src} alt="" width={20} height={14} />
+              <span>{lang.label}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 };

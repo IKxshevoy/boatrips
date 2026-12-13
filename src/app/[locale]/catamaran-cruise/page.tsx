@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import TourPage from "@/components/tour/TourPage";
 import { tours } from "@/data/tours";
 import { pageMetadata } from "@/lib/seo";
+import { getTranslations } from "next-intl/server";
 
 const SLUG = "catamaran-cruise" as const;
 
+// title/description are localized in messages → "seo.catamaran"
 const meta = {
-  title: "Catamaran Cruise Lagos | Sailing Tours Algarve | Boatrips",
-  description:
-    "Book a catamaran cruise in Lagos, Portugal. Sunset, sunrise, daytime & full-day catamaran tours along the Algarve coast. Perfect for families, groups & couples.",
   keywords: [
     "catamaran cruise Lagos",
     "catamaran tour Lagos",
@@ -30,39 +29,24 @@ const meta = {
     "shared catamaran tour Lagos",
     "full day catamaran Algarve",
   ],
-  openGraph: {
-    title: "Catamaran Cruise in Lagos, Algarve | Boatrips",
-    description:
-      "Sail the stunning Algarve coast on a catamaran. Choose from sunset, sunrise, daytime, or full-day tours departing from Lagos, Portugal.",
-    url: "https://www.boatrips.eu/catamaran-cruise",
-    siteName: "Boatrips",
-    type: "website",
-    images: [
-      {
-        url: "https://www.boatrips.eu/Logo.webp",
-        width: 600,
-        height: 600,
-        alt: "Catamaran Cruise Lagos Algarve",
-      },
-    ],
-  },
 } as const;
 
-export function generateMetadata({
+export async function generateMetadata({
   params: { locale },
 }: {
   params: { locale: string };
-}): Metadata {
+}): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "seo.catamaran" });
   return pageMetadata({
     locale,
     path: `/${SLUG}`,
-    title: meta.title,
-    description: meta.description,
+    title: t("title"),
+    description: t("description"),
     keywords: [...meta.keywords],
-    ogTitle: meta.openGraph.title,
-    ogDescription: meta.openGraph.description,
+    ogTitle: t("og_title"),
+    ogDescription: t("og_description"),
     image: tours[SLUG].hero.image,
-    imageAlt: meta.openGraph.images[0].alt,
+    imageAlt: t("og_title"),
   });
 }
 

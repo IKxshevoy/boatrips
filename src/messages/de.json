@@ -2,7 +2,7 @@
   "root": {
     "metadata": {
       "title": "Bootstouren in Lagos, Portugal | Benagil-Höhlen, Delfine & mehr",
-      "description": "Top-bewertete Bootstouren in Lagos, Portugal. Erkunden Sie die Benagil-Höhlen, beobachten Sie Delfine, fahren Sie an Ponta da Piedade vorbei und genießen Sie private Kreuzfahrten mit Yacht oder Katamaran. Perfekt für Familien, Paare und Gruppen im Algarve-Urlaub.",
+      "description": "Top-bewertete Bootstouren in Lagos, Algarve: Benagil-Höhlen, Ponta da Piedade, Delfine, Sonnenuntergang und private Yacht- oder Katamarantouren.",
       "ogTitle": "Unvergessliche Bootstouren in Lagos, Algarve | Benagil, Delfine, Ponta da Piedade",
       "ogDescription": "Erleben Sie die besten Bootstouren in Lagos, Algarve. Entdecken Sie die Benagil-Höhle, beobachten Sie Delfine, schwimmen Sie an versteckten Stränden und genießen Sie die atemberaubende Küste bei einer privaten Yacht- oder Katamaranfahrt."
     }
@@ -520,6 +520,7 @@
   },
   "terms-and-conditions": {
     "title": "Allgemeine Geschäftsbedingungen",
+    "metaDescription": "AGB, Buchungsbedingungen und Datenschutz für Boatrips-Bootstouren in Lagos, Algarve: Buchungen, Stornierungen und Ihre persönlichen Daten.",
     "privacyOverviewTitle": "Übersicht zur Datenschutzrichtlinie",
     "privacyOverviewText": "Diese Datenschutzrichtlinie wurde erstellt, um Personen besser zu dienen, die besorgt darüber sind, wie ihre 'persönlich identifizierbaren Informationen' (PII) online verwendet werden. PII sind Informationen, die allein oder in Kombination mit anderen Informationen verwendet werden können, um eine einzelne Person zu identifizieren, zu kontaktieren oder zu lokalisieren oder um eine Person im Kontext zu identifizieren.",
     "personalInfoTitle": "Welche persönlichen Informationen sammeln wir?",
@@ -638,7 +639,7 @@
     "crumb": "Individuelle Tour",
     "meta": {
       "title": "Individuelle Bootstouren in Lagos, Algarve | Deine Wunschtour | Boatrips",
-      "description": "Gestalte deine eigene private Bootstour in Lagos: Boot, Route, Uhrzeit und Extras wählen — vom Segeltörn bei Sonnenaufgang bis zur Tagesexpedition nach Sagres. Jeder Wunsch wird wahr."
+      "description": "Gestalte deine private Bootstour in Lagos: Boot, Route, Uhrzeit und Extras wählen — vom Segeltörn bei Sonnenaufgang bis zur Sagres-Expedition."
     },
     "hero": {
       "kicker": "Maßgeschneidert · Privat · Unvergesslich",
@@ -883,6 +884,56 @@
         "title": "Leinen los",
         "text": "Bestätigen, in der Marina von Lagos an Bord gehen und einen Tag genießen, der nur für dich gemacht ist."
       }
+    }
+  },
+  "seo": {
+    "tours": {
+      "title": "Alle Bootstouren in Lagos, Portugal | Boatrips",
+      "description": "Alle Bootstouren in Lagos auf einen Blick: Höhlentouren, Sonnenuntergangsfahrten, Katamaran- und Yachttörns entlang der Algarve-Küste.",
+      "og_title": "Alle Bootstouren in Lagos, Algarve | Boatrips",
+      "og_description": "Alle Bootstouren in Lagos auf einen Blick: Höhlentouren, Sonnenuntergangsfahrten, Katamaran- und Yachttörns entlang der Algarve-Küste."
+    },
+    "contact": {
+      "title": "Kontakt | Bootstouren in Lagos, Portugal | Boatrips",
+      "description": "Buchen Sie eine Bootstour, private Charter oder Wunschtour in Lagos, Algarve. Wir sprechen Englisch, Portugiesisch, Spanisch, Französisch und Russisch.",
+      "og_title": "Kontakt Boatrips | Lagos, Algarve",
+      "og_description": "Buchen Sie eine Bootstour, private Charter oder Wunschtour in Lagos, Algarve. Wir sprechen Englisch, Portugiesisch, Spanisch, Französisch und Russisch."
+    },
+    "sunset": {
+      "title": "Sonnenuntergangsfahrt Lagos | Sunset-Bootstour Algarve | Boatrips",
+      "description": "Erleben Sie den goldenen Sonnenuntergang der Algarve vom Meer aus – romantische Bootsfahrt ab Lagos für Paare, Familien und Gruppen.",
+      "og_title": "Sonnenuntergangsfahrt in Lagos, Algarve | Boatrips",
+      "og_description": "Erleben Sie den goldenen Sonnenuntergang der Algarve vom Meer aus – romantische Bootsfahrt ab Lagos für Paare, Familien und Gruppen."
+    },
+    "yacht": {
+      "title": "Yachttour Lagos | Private Segeltörns an der Algarve | Boatrips",
+      "description": "Luxus-Yachttouren in Lagos: Sonnenuntergang, Sonnenaufgang, Golden Hour und private Tagestörns entlang der Algarve-Küste.",
+      "og_title": "Yachttour in Lagos, Algarve | Boatrips",
+      "og_description": "Luxus-Yachttouren in Lagos: Sonnenuntergang, Sonnenaufgang, Golden Hour und private Tagestörns entlang der Algarve-Küste."
+    },
+    "catamaran": {
+      "title": "Katamaranfahrt Lagos | Segeltouren an der Algarve | Boatrips",
+      "description": "Katamarantouren ab Lagos: Sonnenuntergang, Sonnenaufgang, tagsüber oder ganztägig entlang der Algarve – ideal für Familien, Gruppen und Paare.",
+      "og_title": "Katamaranfahrt in Lagos, Algarve | Boatrips",
+      "og_description": "Katamarantouren ab Lagos: Sonnenuntergang, Sonnenaufgang, tagsüber oder ganztägig entlang der Algarve – ideal für Familien, Gruppen und Paare."
+    },
+    "benagil": {
+      "title": "Benagil-Höhle Speedboot-Tour ab Lagos | Algarve | Boatrips",
+      "description": "Besuchen Sie die weltberühmte Benagil-Höhle auf einer rasanten Speedboot-Tour ab Lagos – eine der schönsten Meereshöhlen der Welt.",
+      "og_title": "Benagil-Höhle Speedboot-Tour ab Lagos | Boatrips",
+      "og_description": "Besuchen Sie die weltberühmte Benagil-Höhle auf einer rasanten Speedboot-Tour ab Lagos – eine der schönsten Meereshöhlen der Welt."
+    },
+    "piedade": {
+      "title": "Ponta da Piedade Höhlentour Lagos | Grotten an der Algarve | Boatrips",
+      "description": "Entdecken Sie die Meeresgrotten und goldenen Felsformationen der Ponta da Piedade auf einer Bootstour ab Lagos – eine der schönsten Küsten der Algarve.",
+      "og_title": "Ponta da Piedade Höhlentour | Lagos, Algarve | Boatrips",
+      "og_description": "Entdecken Sie die Meeresgrotten und goldenen Felsformationen der Ponta da Piedade auf einer Bootstour ab Lagos – eine der schönsten Küsten der Algarve."
+    },
+    "piedade2h": {
+      "title": "Ponta da Piedade 2-Stunden-Küstenfahrt Lagos | Boatrips",
+      "description": "2-stündige Küstenfahrt entlang der Ponta da Piedade in Lagos: goldene Klippen, versteckte Grotten und Baden im kristallklaren Atlantik.",
+      "og_title": "2-Stunden-Küstenfahrt an der Ponta da Piedade | Boatrips",
+      "og_description": "2-stündige Küstenfahrt entlang der Ponta da Piedade in Lagos: goldene Klippen, versteckte Grotten und Baden im kristallklaren Atlantik."
     }
   }
 }

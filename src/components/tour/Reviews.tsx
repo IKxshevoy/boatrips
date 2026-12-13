@@ -8,7 +8,7 @@ import type { ReviewType } from "@/data/tours";
 import styles from "./tourClient.module.scss";
 
 const Stars = () => (
-  <span className={styles.stars} aria-label="5/5">
+  <span className={styles.stars} role="img" aria-label="5/5">
     {Array.from({ length: 5 }, (_, i) => (
       <svg key={i} viewBox="0 0 24 24" aria-hidden="true">
         <path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" />

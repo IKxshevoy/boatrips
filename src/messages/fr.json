@@ -2,7 +2,7 @@
   "root": {
     "metadata": {
       "title": "Excursions en bateau à Lagos, Portugal | Grottes de Benagil, Dauphins et plus",
-      "description": "Excursions en bateau les mieux notées à Lagos, Portugal. Explorez les grottes de Benagil, observez les dauphins, passez par Ponta da Piedade et profitez de croisières privées en yacht ou en catamaran. Parfait pour les familles, les couples et les groupes en visite dans l'Algarve.",
+      "description": "Excursions en bateau à Lagos, Algarve : grottes de Benagil, Ponta da Piedade, dauphins, coucher de soleil, yacht ou catamaran privé. Réservez en ligne.",
       "ogTitle": "Excursions Inoubliables en Bateau à Lagos, Algarve | Benagil, Dauphins, Ponta da Piedade",
       "ogDescription": "Participez aux meilleures excursions en bateau à Lagos, Algarve. Découvrez la grotte de Benagil, observez les dauphins, nagez sur des plages cachées et naviguez le long de la magnifique côte en yacht ou en catamaran privé."
     }
@@ -528,6 +528,7 @@
 
   "terms-and-conditions": {
     "title": "Conditions générales",
+    "metaDescription": "Conditions générales, réservation et confidentialité des excursions Boatrips à Lagos, Algarve : réservations, annulations et données personnelles.",
     "privacyOverviewTitle": "Aperçu de la politique de confidentialité",
     "privacyOverviewText": "Cette politique de confidentialité a été établie pour mieux servir les personnes préoccupées par la manière dont leurs 'informations personnellement identifiables' (PII) sont utilisées en ligne. Les PII sont des informations qui peuvent être utilisées seules ou avec d'autres informations pour identifier, contacter ou localiser une personne unique, ou pour identifier un individu dans un contexte spécifique.",
     "personalInfoTitle": "Quelles informations personnelles collectons-nous ?",
@@ -647,7 +648,7 @@
     "crumb": "Sortie sur mesure",
     "meta": {
       "title": "Sorties en bateau sur mesure à Lagos, Algarve | Créez votre excursion | Boatrips",
-      "description": "Créez votre propre sortie privée en bateau à Lagos : bateau, itinéraire, horaire et options — d'une navigation à voile au lever du soleil à une expédition d'une journée vers Sagres. Chaque envie devient réalité."
+      "description": "Créez votre sortie privée en bateau à Lagos : bateau, itinéraire, horaire et options — du lever de soleil en yacht à l'expédition vers Sagres."
     },
     "hero": {
       "kicker": "Sur mesure · Privé · Inoubliable",
@@ -892,6 +893,56 @@
         "title": "Larguez les amarres",
         "text": "Confirmez, embarquez à la marina de Lagos et profitez d'une journée faite rien que pour vous."
       }
+    }
+  },
+  "seo": {
+    "tours": {
+      "title": "Toutes les excursions en bateau à Lagos, Portugal | Boatrips",
+      "description": "Toutes nos excursions en bateau à Lagos : grottes, coucher de soleil, catamaran et yacht privé le long de la magnifique côte de l'Algarve.",
+      "og_title": "Toutes les excursions en bateau à Lagos, Algarve | Boatrips",
+      "og_description": "Toutes nos excursions en bateau à Lagos : grottes, coucher de soleil, catamaran et yacht privé le long de la magnifique côte de l'Algarve."
+    },
+    "contact": {
+      "title": "Contact | Excursions en bateau à Lagos, Portugal | Boatrips",
+      "description": "Réservez une excursion, une location privée ou une sortie sur mesure à Lagos, Algarve. Nous parlons anglais, portugais, espagnol, français et russe.",
+      "og_title": "Contact Boatrips | Lagos, Algarve",
+      "og_description": "Réservez une excursion, une location privée ou une sortie sur mesure à Lagos, Algarve. Nous parlons anglais, portugais, espagnol, français et russe."
+    },
+    "sunset": {
+      "title": "Croisière au coucher du soleil à Lagos | Algarve | Boatrips",
+      "description": "Admirez le coucher de soleil doré de l'Algarve depuis la mer lors d'une croisière romantique à Lagos, idéale pour couples, familles et groupes.",
+      "og_title": "Croisière au coucher du soleil à Lagos, Algarve | Boatrips",
+      "og_description": "Admirez le coucher de soleil doré de l'Algarve depuis la mer lors d'une croisière romantique à Lagos, idéale pour couples, familles et groupes."
+    },
+    "yacht": {
+      "title": "Croisière en yacht à Lagos | Voile privée en Algarve | Boatrips",
+      "description": "Croisières en yacht de luxe à Lagos : coucher et lever du soleil, golden hour et journées privées le long de la côte de l'Algarve.",
+      "og_title": "Croisière en yacht à Lagos, Algarve | Boatrips",
+      "og_description": "Croisières en yacht de luxe à Lagos : coucher et lever du soleil, golden hour et journées privées le long de la côte de l'Algarve."
+    },
+    "catamaran": {
+      "title": "Croisière en catamaran à Lagos | Voile en Algarve | Boatrips",
+      "description": "Croisières en catamaran à Lagos : coucher et lever du soleil, en journée ou à la journée complète en Algarve. Idéal pour familles, groupes et couples.",
+      "og_title": "Croisière en catamaran à Lagos, Algarve | Boatrips",
+      "og_description": "Croisières en catamaran à Lagos : coucher et lever du soleil, en journée ou à la journée complète en Algarve. Idéal pour familles, groupes et couples."
+    },
+    "benagil": {
+      "title": "Grotte de Benagil en bateau rapide depuis Lagos | Boatrips",
+      "description": "Visitez la célèbre grotte de Benagil lors d'une excursion en bateau rapide depuis Lagos – l'une des plus belles grottes marines du monde.",
+      "og_title": "Grotte de Benagil en bateau rapide depuis Lagos | Boatrips",
+      "og_description": "Visitez la célèbre grotte de Benagil lors d'une excursion en bateau rapide depuis Lagos – l'une des plus belles grottes marines du monde."
+    },
+    "piedade": {
+      "title": "Grottes de Ponta da Piedade en bateau à Lagos | Boatrips",
+      "description": "Explorez les grottes marines et les rochers dorés de Ponta da Piedade lors d'une excursion en bateau depuis Lagos, l'un des plus beaux littoraux de l'Algarve.",
+      "og_title": "Grottes de Ponta da Piedade | Lagos, Algarve | Boatrips",
+      "og_description": "Explorez les grottes marines et les rochers dorés de Ponta da Piedade lors d'une excursion en bateau depuis Lagos, l'un des plus beaux littoraux de l'Algarve."
+    },
+    "piedade2h": {
+      "title": "Croisière côtière de 2 h à Ponta da Piedade, Lagos | Boatrips",
+      "description": "Croisière de 2 heures le long de Ponta da Piedade à Lagos : falaises dorées, grottes cachées et baignade dans les eaux cristallines de l'Atlantique.",
+      "og_title": "Croisière côtière de 2 h à Ponta da Piedade | Boatrips",
+      "og_description": "Croisière de 2 heures le long de Ponta da Piedade à Lagos : falaises dorées, grottes cachées et baignade dans les eaux cristallines de l'Atlantique."
     }
   }
 }

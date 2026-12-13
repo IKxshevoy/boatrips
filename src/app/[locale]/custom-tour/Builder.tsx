@@ -482,7 +482,14 @@ const Builder = () => {
           </div>
 
           <div className={s.ticketBody}>
-            <div className={s.progress} aria-label={`${progress}%`}>
+            <div
+              className={s.progress}
+              role="progressbar"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={progress}
+              aria-label={`${progress}%`}
+            >
               <span style={{ width: `${progress}%` }} />
             </div>
 

@@ -61,7 +61,11 @@
   box-shadow: var(--shadow-lg);
   animation: pop 0.2s var(--ease);
 
-  button {
+  &:not(.open) {
+    display: none;
+  }
+
+  a {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -79,7 +83,7 @@
       object-fit: cover;
     }
 
-    &[aria-selected="true"] {
+    &[aria-current="true"] {
       color: var(--c-ocean);
       background: var(--c-sky);
     }
@@ -105,7 +109,7 @@
     min-height: 50px;
   }
 
-  .languageMenu {
+  .languageMenu.open {
     position: static;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -114,7 +118,7 @@
     box-shadow: none;
   }
 
-  .languageMenu button {
+  .languageMenu a {
     justify-content: center;
   }
 }

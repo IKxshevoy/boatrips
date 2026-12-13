@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import ToursClient from "./ToursClient";
 import { pageMetadata } from "@/lib/seo";
+import { getTranslations } from "next-intl/server";
 
+// title/description are localized in messages → "seo.tours"
 const meta = {
-  title: "All Boat Tours Lagos Portugal | Boatrips",
-  description:
-    "Browse all boat tours in Lagos, Portugal. Cave tours, sunset cruises, catamaran sailing, yacht charters & more along the stunning Algarve coastline.",
   keywords: [
     "boat tours Lagos Portugal",
     "all tours Lagos",
@@ -20,39 +19,24 @@ const meta = {
     "best boat tours Lagos",
     "ocean tours Lagos Portugal",
   ],
-  openGraph: {
-    title: "All Boat Tours in Lagos, Algarve | Boatrips",
-    description:
-      "Explore our full range of boat tours in Lagos, Portugal — from cave tours and sunset cruises to catamaran and yacht charters along the Algarve coast.",
-    url: "https://www.boatrips.eu/tours",
-    siteName: "Boatrips",
-    type: "website",
-    images: [
-      {
-        url: "https://www.boatrips.eu/Logo.webp",
-        width: 600,
-        height: 600,
-        alt: "Boat Tours Lagos Portugal",
-      },
-    ],
-  },
 } as const;
 
-export function generateMetadata({
+export async function generateMetadata({
   params: { locale },
 }: {
   params: { locale: string };
-}): Metadata {
+}): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "seo.tours" });
   return pageMetadata({
     locale,
     path: "/tours",
-    title: meta.title,
-    description: meta.description,
+    title: t("title"),
+    description: t("description"),
     keywords: [...meta.keywords],
-    ogTitle: meta.openGraph.title,
-    ogDescription: meta.openGraph.description,
+    ogTitle: t("og_title"),
+    ogDescription: t("og_description"),
     image: "/classic/19.webp",
-    imageAlt: meta.openGraph.images[0].alt,
+    imageAlt: t("og_title"),
   });
 }
 

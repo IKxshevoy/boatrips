@@ -2,7 +2,7 @@
   "root": {
     "metadata": {
       "title": "Boatrips in Lagos, Portugal | Benagil Caves, Dolphins & More",
-      "description": "Top-rated boat tours in Lagos, Portugal. Explore Benagil caves, see dolphins, cruise past Ponta da Piedade, and enjoy private yacht or catamaran cruises. Perfect for families, couples, and groups visiting the Algarve.",
+      "description": "Top-rated boat tours in Lagos, Algarve: Benagil caves, Ponta da Piedade, dolphins, sunset cruises and private yacht or catamaran trips. Book online.",
       "ogTitle": "Unforgettable Boat Trips in Lagos, Algarve | Benagil, Dolphins, Ponta da Piedade",
       "ogDescription": "Join the best boat tours in Lagos, Algarve. Discover Benagil cave, watch dolphins, swim in hidden beaches, and cruise the stunning coastline with private yacht or catamaran options."
     }
@@ -529,6 +529,7 @@
   },
   "terms-and-conditions": {
     "title": "Terms and Conditions",
+    "metaDescription": "Terms, booking conditions and privacy policy for Boatrips boat tours in Lagos, Algarve: how we handle bookings, cancellations and your personal data.",
     "privacyOverviewTitle": "Privacy Policy Overview",
     "privacyOverviewText": "This privacy policy has been compiled to better serve those who are concerned with how their ‘Personally Identifiable Information’ (PII) is being used online. PII is information that can be used on its own or with other information to identify, contact, or locate a single person, or to identify an individual in context.",
     "personalInfoTitle": "What Personal Information Do We Collect?",
@@ -648,7 +649,7 @@
     "crumb": "Custom tour",
     "meta": {
       "title": "Custom Boat Tours in Lagos, Algarve | Design Your Own Trip | Boatrips",
-      "description": "Design your own private boat trip in Lagos: pick the boat, route, time and extras — from a sunrise yacht sail to a full-day expedition to Sagres. Any wish, we make it happen."
+      "description": "Design your own private boat trip in Lagos: choose the boat, route, time and extras — from a sunrise yacht sail to a full-day Sagres expedition."
     },
     "hero": {
       "kicker": "Tailor-made · Private · Unforgettable",
@@ -893,6 +894,56 @@
         "title": "Set sail",
         "text": "Confirm, step aboard in Lagos marina and enjoy a day that was made just for you."
       }
+    }
+  },
+  "seo": {
+    "tours": {
+      "title": "All Boat Tours Lagos Portugal | Boatrips",
+      "description": "Browse all boat tours in Lagos, Portugal. Cave tours, sunset cruises, catamaran sailing, yacht charters & more along the stunning Algarve coastline.",
+      "og_title": "All Boat Tours in Lagos, Algarve | Boatrips",
+      "og_description": "Explore our full range of boat tours in Lagos, Portugal — from cave tours and sunset cruises to catamaran and yacht charters along the Algarve coast."
+    },
+    "contact": {
+      "title": "Contact Boatrips | Boat Tours Lagos Portugal",
+      "description": "Book a boat tour, private charter or custom trip in Lagos, Algarve. We speak English, Portuguese, Spanish, French & Russian.",
+      "og_title": "Contact Boatrips | Lagos, Algarve",
+      "og_description": "Contact us to book a boat tour or private charter in Lagos, Portugal. We're happy to help you plan your perfect Algarve experience."
+    },
+    "sunset": {
+      "title": "Sunset Cruise Lagos | Algarve Sunset Boat Tour | Boatrips",
+      "description": "Watch the golden Algarve sunset from the sea on a romantic boat cruise in Lagos, Portugal. Perfect for couples, families and groups.",
+      "og_title": "Sunset Cruise in Lagos, Algarve | Boatrips",
+      "og_description": "Watch a spectacular Algarve sunset from the sea. Join our sunset boat cruise in Lagos, Portugal — perfect for couples and groups."
+    },
+    "yacht": {
+      "title": "Yacht Cruise Lagos | Private Sailing Tours Algarve | Boatrips",
+      "description": "Luxury yacht cruises in Lagos, Portugal. Sunset, sunrise, golden hour & full-day private yacht tours along the stunning Algarve coastline.",
+      "og_title": "Yacht Cruise in Lagos, Algarve | Boatrips",
+      "og_description": "Experience a luxury yacht cruise in Lagos, Portugal. Private sunset, sunrise & full-day yacht tours along the breathtaking Algarve coast."
+    },
+    "catamaran": {
+      "title": "Catamaran Cruise Lagos | Sailing Tours Algarve | Boatrips",
+      "description": "Catamaran cruises in Lagos, Portugal: sunset, sunrise, daytime & full-day tours along the Algarve coast. Perfect for families, groups & couples.",
+      "og_title": "Catamaran Cruise in Lagos, Algarve | Boatrips",
+      "og_description": "Sail the stunning Algarve coast on a catamaran. Choose from sunset, sunrise, daytime, or full-day tours departing from Lagos, Portugal."
+    },
+    "benagil": {
+      "title": "Benagil Cave Speed Boat Tour Lagos | Algarve Cave Tour | Boatrips",
+      "description": "Visit the world-famous Benagil Cave on a thrilling speed boat tour from Lagos. One of the most breathtaking sea caves in the world, on the Algarve coast.",
+      "og_title": "Benagil Cave Speed Boat Tour from Lagos | Boatrips",
+      "og_description": "See the iconic Benagil Cave — one of the world's most beautiful sea caves — on a thrilling speed boat tour departing from Lagos, Algarve."
+    },
+    "piedade": {
+      "title": "Ponta da Piedade Caves Cruise Lagos | Sea Cave Tour | Boatrips",
+      "description": "Explore the sea caves and golden rock formations of Ponta da Piedade on a boat tour from Lagos — one of the most beautiful coastlines in the Algarve.",
+      "og_title": "Ponta da Piedade Caves Cruise | Lagos, Algarve | Boatrips",
+      "og_description": "Discover the iconic sea caves and dramatic cliffs of Ponta da Piedade on a guided boat tour from Lagos, Portugal."
+    },
+    "piedade2h": {
+      "title": "Ponta da Piedade 2 Hour Coastline Cruise Lagos | Boatrips",
+      "description": "2-hour coastline boat cruise along Ponta da Piedade in Lagos, Portugal. See golden cliffs, hidden grottoes and swim in crystal-clear Atlantic waters.",
+      "og_title": "2 Hour Coastline Cruise at Ponta da Piedade | Lagos | Boatrips",
+      "og_description": "Cruise along the stunning Ponta da Piedade coastline in Lagos. See dramatic cliffs, hidden grottoes and enjoy a swim in the crystal-clear Atlantic."
     }
   }
 }

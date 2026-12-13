@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import TourPage from "@/components/tour/TourPage";
 import { tours } from "@/data/tours";
 import { pageMetadata } from "@/lib/seo";
+import { getTranslations } from "next-intl/server";
 
 const SLUG = "sunset-cruise" as const;
 
+// title/description are localized in messages → "seo.sunset"
 const meta = {
-  title: "Sunset Cruise Lagos | Algarve Sunset Boat Tour | Boatrips",
-  description:
-    "Watch the golden Algarve sunset from the sea on a romantic boat cruise in Lagos, Portugal. Perfect for couples, families and groups. Book your sunset tour today.",
   keywords: [
     "sunset cruise Lagos",
     "sunset boat tour Lagos",
@@ -25,39 +24,24 @@ const meta = {
     "evening cruise Algarve",
     "sunset boat ride Lagos",
   ],
-  openGraph: {
-    title: "Sunset Cruise in Lagos, Algarve | Boatrips",
-    description:
-      "Watch a spectacular Algarve sunset from the sea. Join our sunset boat cruise in Lagos, Portugal — perfect for couples and groups.",
-    url: "https://www.boatrips.eu/sunset-cruise",
-    siteName: "Boatrips",
-    type: "website",
-    images: [
-      {
-        url: "https://www.boatrips.eu/Logo.webp",
-        width: 600,
-        height: 600,
-        alt: "Sunset Cruise Lagos Algarve",
-      },
-    ],
-  },
 } as const;
 
-export function generateMetadata({
+export async function generateMetadata({
   params: { locale },
 }: {
   params: { locale: string };
-}): Metadata {
+}): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "seo.sunset" });
   return pageMetadata({
     locale,
     path: `/${SLUG}`,
-    title: meta.title,
-    description: meta.description,
+    title: t("title"),
+    description: t("description"),
     keywords: [...meta.keywords],
-    ogTitle: meta.openGraph.title,
-    ogDescription: meta.openGraph.description,
+    ogTitle: t("og_title"),
+    ogDescription: t("og_description"),
     image: tours[SLUG].hero.image,
-    imageAlt: meta.openGraph.images[0].alt,
+    imageAlt: t("og_title"),
   });
 }
 

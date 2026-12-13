@@ -2,7 +2,7 @@
   "root": {
     "metadata": {
       "title": "Passeios de barco em Lagos, Portugal | Grutas de Benagil, Golfinhos e Mais",
-      "description": "Passeios de barco com as melhores avaliações em Lagos, Portugal. Explore as grutas de Benagil, observe golfinhos, passe por Ponta da Piedade e desfrute de cruzeiros privados de iate ou catamarã. Ideal para famílias, casais e grupos em visita ao Algarve.",
+      "description": "Passeios de barco em Lagos, Algarve: grutas de Benagil, Ponta da Piedade, golfinhos, pôr do sol e cruzeiros privados de iate ou catamarã. Reserve online.",
       "ogTitle": "Passeios de Barco Inesquecíveis em Lagos, Algarve | Benagil, Golfinhos, Ponta da Piedade",
       "ogDescription": "Participe dos melhores passeios de barco em Lagos, Algarve. Descubra a gruta de Benagil, veja golfinhos, nade em praias escondidas e navegue pela costa deslumbrante em iate ou catamarã privado."
     }
@@ -534,6 +534,7 @@
 
   "terms-and-conditions": {
     "title": "Termos e Condições",
+    "metaDescription": "Termos, condições de reserva e privacidade dos passeios Boatrips em Lagos, Algarve: reservas, cancelamentos e os seus dados pessoais.",
     "privacyOverviewTitle": "Visão Geral da Política de Privacidade",
     "privacyOverviewText": "Esta política de privacidade foi compilada para melhor servir aqueles que estão preocupados com a forma como suas 'Informações Pessoalmente Identificáveis' (PII) estão sendo usadas online. PII são informações que podem ser usadas sozinhas ou com outras informações para identificar, contactar ou localizar uma única pessoa, ou para identificar um indivíduo em contexto.",
     "personalInfoTitle": "Que informações pessoais recolhemos?",
@@ -653,7 +654,7 @@
     "crumb": "Passeio à medida",
     "meta": {
       "title": "Passeios de barco à medida em Lagos, Algarve | Crie o seu passeio | Boatrips",
-      "description": "Crie o seu próprio passeio de barco privado em Lagos: escolha o barco, o percurso, a hora e os extras — de uma velejada ao nascer do sol a uma expedição de um dia até Sagres. Qualquer desejo, tornamos realidade."
+      "description": "Crie o seu passeio de barco privado em Lagos: barco, percurso, hora e extras — de uma velejada ao nascer do sol a uma expedição até Sagres."
     },
     "hero": {
       "kicker": "À medida · Privado · Inesquecível",
@@ -898,6 +899,56 @@
         "title": "Zarpar",
         "text": "Confirme, embarque na marina de Lagos e aproveite um dia feito só para si."
       }
+    }
+  },
+  "seo": {
+    "tours": {
+      "title": "Todos os passeios de barco em Lagos, Portugal | Boatrips",
+      "description": "Todos os passeios de barco em Lagos: grutas, pôr do sol, catamarã e iate privado ao longo da deslumbrante costa do Algarve.",
+      "og_title": "Todos os passeios de barco em Lagos, Algarve | Boatrips",
+      "og_description": "Todos os passeios de barco em Lagos: grutas, pôr do sol, catamarã e iate privado ao longo da deslumbrante costa do Algarve."
+    },
+    "contact": {
+      "title": "Contacto | Passeios de barco em Lagos, Portugal | Boatrips",
+      "description": "Reserve um passeio de barco, fretamento privado ou passeio à medida em Lagos, Algarve. Falamos inglês, português, espanhol, francês e russo.",
+      "og_title": "Contacto Boatrips | Lagos, Algarve",
+      "og_description": "Reserve um passeio de barco, fretamento privado ou passeio à medida em Lagos, Algarve. Falamos inglês, português, espanhol, francês e russo."
+    },
+    "sunset": {
+      "title": "Cruzeiro ao pôr do sol em Lagos | Algarve | Boatrips",
+      "description": "Veja o pôr do sol dourado do Algarve a partir do mar num cruzeiro romântico em Lagos. Ideal para casais, famílias e grupos.",
+      "og_title": "Cruzeiro ao pôr do sol em Lagos, Algarve | Boatrips",
+      "og_description": "Veja o pôr do sol dourado do Algarve a partir do mar num cruzeiro romântico em Lagos. Ideal para casais, famílias e grupos."
+    },
+    "yacht": {
+      "title": "Cruzeiro de iate em Lagos | Passeios à vela no Algarve | Boatrips",
+      "description": "Cruzeiros de iate de luxo em Lagos: pôr do sol, nascer do sol, golden hour e passeios privados de dia inteiro na costa do Algarve.",
+      "og_title": "Cruzeiro de iate em Lagos, Algarve | Boatrips",
+      "og_description": "Cruzeiros de iate de luxo em Lagos: pôr do sol, nascer do sol, golden hour e passeios privados de dia inteiro na costa do Algarve."
+    },
+    "catamaran": {
+      "title": "Cruzeiro de catamarã em Lagos | Passeios à vela no Algarve | Boatrips",
+      "description": "Cruzeiros de catamarã em Lagos: pôr do sol, nascer do sol, durante o dia ou dia inteiro no Algarve. Ideal para famílias, grupos e casais.",
+      "og_title": "Cruzeiro de catamarã em Lagos, Algarve | Boatrips",
+      "og_description": "Cruzeiros de catamarã em Lagos: pôr do sol, nascer do sol, durante o dia ou dia inteiro no Algarve. Ideal para famílias, grupos e casais."
+    },
+    "benagil": {
+      "title": "Gruta de Benagil em barco rápido desde Lagos | Boatrips",
+      "description": "Visite a famosa gruta de Benagil num emocionante passeio de barco rápido desde Lagos – uma das grutas marinhas mais bonitas do mundo.",
+      "og_title": "Gruta de Benagil em barco rápido desde Lagos | Boatrips",
+      "og_description": "Visite a famosa gruta de Benagil num emocionante passeio de barco rápido desde Lagos – uma das grutas marinhas mais bonitas do mundo."
+    },
+    "piedade": {
+      "title": "Grutas da Ponta da Piedade de barco em Lagos | Boatrips",
+      "description": "Explore as grutas marinhas e as formações rochosas douradas da Ponta da Piedade num passeio de barco desde Lagos, uma das costas mais bonitas do Algarve.",
+      "og_title": "Grutas da Ponta da Piedade | Lagos, Algarve | Boatrips",
+      "og_description": "Explore as grutas marinhas e as formações rochosas douradas da Ponta da Piedade num passeio de barco desde Lagos, uma das costas mais bonitas do Algarve."
+    },
+    "piedade2h": {
+      "title": "Cruzeiro costeiro de 2 horas na Ponta da Piedade | Boatrips",
+      "description": "Cruzeiro de 2 horas pela costa da Ponta da Piedade em Lagos: falésias douradas, grutas escondidas e um mergulho nas águas cristalinas do Atlântico.",
+      "og_title": "Cruzeiro costeiro de 2 horas na Ponta da Piedade | Boatrips",
+      "og_description": "Cruzeiro de 2 horas pela costa da Ponta da Piedade em Lagos: falésias douradas, grutas escondidas e um mergulho nas águas cristalinas do Atlântico."
     }
   }
 }

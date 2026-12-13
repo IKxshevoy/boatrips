@@ -63,7 +63,7 @@ const Slider = () => {
           <Image
             key={s.path}
             src={s.path}
-            alt=""
+            alt={`${t(`slide_${index}_title`)} ${t(`slide_${index}_subTitle`)} — Lagos, Algarve`}
             fill
             sizes="100vw"
             quality={70}
@@ -77,7 +77,8 @@ const Slider = () => {
 
         <div className={`container ${styles.content}`}>
           <h1 className="visually-hidden">{root("title")}</h1>
-          <div key={active} className={styles.copy} aria-live="polite">
+          {/* announce slide changes only while paused (user in control), not on every auto-rotation */}
+          <div key={active} className={styles.copy} aria-live={paused ? "polite" : "off"}>
             <p className={styles.eyebrow}>{t(`slide_${active}_title`)}</p>
             <h2 className={styles.contentTitle}>{t(`slide_${active}_subTitle`)}</h2>
             <p className={styles.contentText}>
@@ -95,6 +96,7 @@ const Slider = () => {
             </Cta>
             <Link href={slide.href} className={styles.more}>
               {t("read_more")}
+              <span className="visually-hidden">: {t(`slide_${active}_subTitle`)}</span>
             </Link>
           </div>
         </div>

@@ -123,10 +123,15 @@
   display: flex;
   gap: 12px;
 
+  /* the badges are white artwork on transparent — show them straight on
+     the dark footer (a white backing made them invisible) */
   img {
-    border-radius: 10px;
-    background: var(--c-white);
-    padding: 4px;
+    opacity: 0.9;
+    transition: opacity 0.2s;
+
+    &:hover {
+      opacity: 1;
+    }
   }
 }
 

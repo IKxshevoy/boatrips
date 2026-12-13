@@ -37,9 +37,12 @@ const ToursClient = () => {
 
       <section
         className={`${styles.listing} ripple-bg`}
-        aria-label={ui("all_tours")}
+        aria-labelledby="all-tours-title"
       >
         <div className="container">
+          <h2 id="all-tours-title" className="visually-hidden">
+            {ui("all_tours")}
+          </h2>
           <p className={styles.intro}>{exp("description")}</p>
           <ul className={styles.grid}>
             {tourCards.map(({ slug, key, image }, i) => {

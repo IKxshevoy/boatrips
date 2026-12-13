@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import TourPage from "@/components/tour/TourPage";
 import { tours } from "@/data/tours";
 import { pageMetadata } from "@/lib/seo";
+import { getTranslations } from "next-intl/server";
 
 const SLUG = "ponta-da-piedade-caves-cruise" as const;
 
+// title/description are localized in messages → "seo.piedade"
 const meta = {
-  title: "Ponta da Piedade Caves Cruise Lagos | Sea Cave Tour Algarve | Boatrips",
-  description:
-    "Explore the stunning sea caves and golden rock formations of Ponta da Piedade on a boat tour from Lagos. One of the most beautiful coastlines in the Algarve.",
   keywords: [
     "Ponta da Piedade tour",
     "Ponta da Piedade caves",
@@ -26,39 +25,24 @@ const meta = {
     "Lagos rock arch tour",
     "Algarve sea caves",
   ],
-  openGraph: {
-    title: "Ponta da Piedade Caves Cruise | Lagos, Algarve | Boatrips",
-    description:
-      "Discover the iconic sea caves and dramatic cliffs of Ponta da Piedade on a guided boat tour from Lagos, Portugal.",
-    url: "https://www.boatrips.eu/ponta-da-piedade-caves-cruise",
-    siteName: "Boatrips",
-    type: "website",
-    images: [
-      {
-        url: "https://www.boatrips.eu/Logo.webp",
-        width: 600,
-        height: 600,
-        alt: "Ponta da Piedade Caves Cruise Lagos",
-      },
-    ],
-  },
 } as const;
 
-export function generateMetadata({
+export async function generateMetadata({
   params: { locale },
 }: {
   params: { locale: string };
-}): Metadata {
+}): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "seo.piedade" });
   return pageMetadata({
     locale,
     path: `/${SLUG}`,
-    title: meta.title,
-    description: meta.description,
+    title: t("title"),
+    description: t("description"),
     keywords: [...meta.keywords],
-    ogTitle: meta.openGraph.title,
-    ogDescription: meta.openGraph.description,
+    ogTitle: t("og_title"),
+    ogDescription: t("og_description"),
     image: tours[SLUG].hero.image,
-    imageAlt: meta.openGraph.images[0].alt,
+    imageAlt: t("og_title"),
   });
 }
 
